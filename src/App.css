@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  box-sizing: border-box;
+  padding: 0%;
+  margin: 0%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f7f1e3;
+}
+
+.container {
+  width: 800px;
+  height: 500px;
+  background-color: #0a3d62;
+  border-radius: 10px;
+  display: flex;
+  box-shadow: 10 10 10px rgb(0, 0, 0.2);
+
+}
+
+.image {
+  width: 350px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-left: 40px;
+
+}
+
+.image img {
+  width: 400px;
+  height: 300px;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.text {
+  display: block;
+  color: whitesmoke;
+  flex: 1;
+  padding: 20px;
+}
+
+.text h1 {
+  margin-bottom: 20px;
+  padding: 15px 0;
+  font-size: 35px;
+}
+.input-container{
+  margin-bottom: 15px;
+
+}
+label {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  height: 35px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 25px;
+
+}
+button{
+  font-size: 20px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4b7bec;
+  margin-bottom: 20px;
+  cursor: pointer;
+
+  color: white;
+  transition: background-color 0.1;
+}
+button:hover{
+  background-color:#3867d6;
+}
+.result{
+  border:2px solid #6a89cc;
+  padding: 10px;
+  
+}
+.result :first-child{
+  font-size: 25px;
+  color: #82ccdd;
+}
+.result  :last-child{
+  font-size: 17px;
+  color:#95afc0 ;
+}
+.error{
+  color: red;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.clear{
+  background-color: rgb(241, 64, 64);
+  transition: background-color 0.3;
+  margin-left: 20px;
+}
+.clear:hover{
+  background-color: red;
+}
